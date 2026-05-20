@@ -1,0 +1,27 @@
+# Model checkpoints
+checkpoints/
+
+# AGENTS
+AGENTS.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+
+# Eval results
+eval_results.csv

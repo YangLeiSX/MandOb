@@ -1,0 +1,7 @@
+torch==2.6.0
+torchvision==0.21.0
+numpy==2.1.2
+opencv-python==4.12.0.88
+pypinyin==0.55.0
+einops==0.8.1
+editdistance==0.8.1
